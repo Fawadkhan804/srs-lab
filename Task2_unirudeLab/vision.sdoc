@@ -7,3 +7,14 @@ PROBLEM STATEMENT
 
 About 25 university buses carry students and staff along Peshawar routes every day. Seats are written by hand in a register, and fees are paid at the accounts counter. Passengers cannot know where a bus is or whether a seat is free, so they wait at stops with no information, and some buses run overcrowded while others run almost empty. At the start of each semester, registering seats takes transport staff about three working days. Every month, fee disputes take up the time of transport and accounts staff. Parents cannot tell whether their child has boarded the bus. Without reliable data on demand for each route, the university cannot plan how many buses it needs.
 <<<
+
+[TEXT]
+STATEMENT: >>>
+VISION STATEMENT
+
+For students, staff and parents who need a reliable daily bus journey,
+UniRide is a campus transport management system
+that lets users reserve a seat, check fee status and follow each bus in one place.
+Unlike paper registers and payments at the accounts counter,
+UniRide gives the transport office live seat availability and route demand data.
+<<<
