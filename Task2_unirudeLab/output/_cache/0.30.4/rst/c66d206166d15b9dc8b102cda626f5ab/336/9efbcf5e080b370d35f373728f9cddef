@@ -1,0 +1,13 @@
+<div class="document">
+<p>SCOPE</p>
+<p>In scope:
+1. Seat booking and cancellation by students and staff
+2. Fee payment status for each student
+3. Trip start and end reporting by drivers
+4. Passenger list for each bus, for gate security</p>
+<p>Out of scope:
+1. Route planning and optimisation
+2. Vehicle maintenance management
+3. Driver payroll
+4. Building a payment gateway</p>
+</div>
