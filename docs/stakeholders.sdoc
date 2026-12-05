@@ -44,6 +44,14 @@ STATEMENT: Stakeholder: Vice Chancellor's office. Category: Sponsor. Interest: L
 UID: STK-10
 STATEMENT: Stakeholder: Bus workshop. Category: Supplier. Interest: Low. Influence: Low. Concerns: They need timely notice of vehicle service needs. Strategy: Monitor through occasional coordination.
 
+[REQUIREMENT]
+UID: STK-11
+STATEMENT: Stakeholder: University disability support office. Category: Operator. Interest: High. Influence: Medium. Concerns: They need students with mobility needs to have practical access to transport services. Strategy: Keep informed through accessibility reviews.
+
+[REQUIREMENT]
+UID: STK-12
+STATEMENT: Stakeholder: Campus emergency response office. Category: Affected non-user. Interest: Medium. Influence: Medium. Concerns: They need reliable passenger and trip information during a transport incident. Strategy: Keep informed through incident coordination updates.
+
 [[/SECTION]]
 
 [[SECTION]]
@@ -59,7 +67,7 @@ STATEMENT: Keep satisfied: STK-09. This stakeholder has high influence but low i
 
 [REQUIREMENT]
 UID: GRID-03
-STATEMENT: Keep informed: STK-02, STK-05, STK-06, and STK-07. These stakeholders have lower influence but medium or high interest.
+STATEMENT: Keep informed: STK-02, STK-05, STK-06, STK-07, STK-11, and STK-12. These stakeholders have lower influence but medium or high interest.
 
 [REQUIREMENT]
 UID: GRID-04
