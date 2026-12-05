@@ -1,0 +1,68 @@
+[DOCUMENT]
+TITLE: UniRide Stakeholder Register
+
+[[SECTION]]
+TITLE: Stakeholder register
+
+[REQUIREMENT]
+UID: STK-01
+STATEMENT: Stakeholder: Student commuters. Category: User. Interest: High. Influence: High. Concerns: They need a reliable seat and clear bus availability information. Strategy: Manage closely through student feedback and review sessions.
+
+[REQUIREMENT]
+UID: STK-02
+STATEMENT: Stakeholder: University staff commuters. Category: User. Interest: High. Influence: Medium. Concerns: They need dependable transport and timely arrival information. Strategy: Keep informed through regular service updates.
+
+[REQUIREMENT]
+UID: STK-03
+STATEMENT: Stakeholder: Transport in-charge. Category: Operator. Interest: High. Influence: High. Concerns: They need control of routes, seat allocation, and passenger complaints. Strategy: Manage closely through interviews and release reviews.
+
+[REQUIREMENT]
+UID: STK-04
+STATEMENT: Stakeholder: Accounts officer. Category: Operator. Interest: Medium. Influence: High. Concerns: They need accurate fee records and fewer payment disputes. Strategy: Manage closely through regular data checks.
+
+[REQUIREMENT]
+UID: STK-05
+STATEMENT: Stakeholder: Bus drivers. Category: User. Interest: High. Influence: Medium. Concerns: They need correct passenger lists and simple trip reporting. Strategy: Keep informed through training and updates.
+
+[REQUIREMENT]
+UID: STK-06
+STATEMENT: Stakeholder: Parents. Category: Affected non-user. Interest: High. Influence: Low. Concerns: They need to know whether their child boarded the bus and whether there is a delay. Strategy: Keep informed through boarding and delay notices.
+
+[REQUIREMENT]
+UID: STK-07
+STATEMENT: Stakeholder: Gate security. Category: Affected non-user. Interest: Medium. Influence: Medium. Concerns: They need an accurate passenger list for each bus. Strategy: Keep informed through passenger-list updates.
+
+[REQUIREMENT]
+UID: STK-08
+STATEMENT: Stakeholder: IT department. Category: Operator. Interest: Medium. Influence: High. Concerns: They need a system that can be supported within available university resources. Strategy: Manage closely through technical reviews.
+
+[REQUIREMENT]
+UID: STK-09
+STATEMENT: Stakeholder: Vice Chancellor's office. Category: Sponsor. Interest: Low. Influence: High. Concerns: They need the transport service to operate without major complaints or unnecessary cost. Strategy: Keep satisfied through milestone reports.
+
+[REQUIREMENT]
+UID: STK-10
+STATEMENT: Stakeholder: Bus workshop. Category: Supplier. Interest: Low. Influence: Low. Concerns: They need timely notice of vehicle service needs. Strategy: Monitor through occasional coordination.
+
+[[/SECTION]]
+
+[[SECTION]]
+TITLE: Power and interest grid
+
+[REQUIREMENT]
+UID: GRID-01
+STATEMENT: Manage closely: STK-01, STK-03, STK-04, and STK-08. These stakeholders have high influence and medium or high interest.
+
+[REQUIREMENT]
+UID: GRID-02
+STATEMENT: Keep satisfied: STK-09. This stakeholder has high influence but low interest.
+
+[REQUIREMENT]
+UID: GRID-03
+STATEMENT: Keep informed: STK-02, STK-05, STK-06, and STK-07. These stakeholders have lower influence but medium or high interest.
+
+[REQUIREMENT]
+UID: GRID-04
+STATEMENT: Monitor: STK-10. This stakeholder has low influence and low interest.
+
+[[/SECTION]]
